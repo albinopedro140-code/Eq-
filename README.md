@@ -1,1 +1,2 @@
-# Eq-
+# Equilíbrio 2.0
+Envie os cinco arquivos do aplicativo para a raiz de um novo repositório GitHub. Em Settings > Pages, selecione Deploy from a branch, main, / (root). Abra o endereço publicado. No Safari do iPhone, use Compartilhar > Adicionar à Tela de Início. No Android, use o menu do Chrome > Instalar aplicativo ou Adicionar à tela inicial. O modo offline depende do primeiro carregamento completo. Dados locais não sincronizam entre dispositivos. Exporte backups em Ajustes. Exercícios são complementares, não tratamento clínico. Sessões precisam ser encerradas e salvas para entrar no histórico.
